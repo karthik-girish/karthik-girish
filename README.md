@@ -1,12 +1,12 @@
 # Karthik G
 
-I'm an robotic & automation engineering student at APJ Abdul Kalam Technological University (KTU), passionate about robotics, embedded systems, and building smart IoT devices. I love turning concepts into tangible hardware projects!
+I'm a robotic & automation engineering student at APJ Abdul Kalam Technological University (KTU), passionate about robotics, embedded systems, and building smart IoT devices. I love turning concepts into tangible hardware projects!
 
 ##  Tech Stack & Tools
 
 * **Microcontrollers & Hardware:** ESP32, 8051 Architecture, NEO-6M GPS, Stepper Motors, Motor Drivers (L298N, ULN2003)
 
-* **Protocols & Platforms:** Arduino IDE, Blynk IoT
+* **Protocols & Platforms:** Arduino IDE, Blynk IoT, Fusion 360
 
 * **Languages:** C/C++ (Arduino), Python
 
@@ -19,6 +19,11 @@ I'm an robotic & automation engineering student at APJ Abdul Kalam Technological
 * **IoT GPS Tracking Car :** A smart vehicle utilizing an ESP32 and a NEO-6M GPS module to track and transmit real-time latitude and longitude data.
 
 * **Electronic Timer Based Control of Conveyor Belt Systems :** It include Object Detection Using IR Sensors to detect presence of objects on the belt and pause or resume movement accordingly.
+
+* **Computer Aided Design and 3D printing of Rotary Indexing Table with four stations actuated by electric drive :** 3D printed Rotary indexing table with four stations actuated by stepper motor.
+
+* **Planetery Gear Assembly :** To demonstrate an FDM printed assembly and created CAD model.
+
 
 ##  GitHub Stats
 
